@@ -1136,14 +1136,14 @@ http://221.9.80.62:18090/rtp/239.253.142.100:3000
 
 
 #EXTINF:-1 ,大连新闻
-http://124.77.81.21:1905/proxy/dalian-7.m3u8
+http://125.94.244.169:7004/proxy/dalian-7.m3u8
 #EXTINF:-1 ,大连生活
-http://124.77.81.21:1905/proxy/dalian-8.m3u8
+http://125.94.244.169:7004/proxy/dalian-8.m3u8
 #EXTINF:-1 ,大连文体
-http://124.77.81.21:1905/proxy/dalian-9.m3u8
+http://125.94.244.169:7004/proxy/dalian-9.m3u8
 #EXTINF:-1 ,辽宁经济
-http://124.77.81.21:1905/proxy/liaoning-eaecc3f39a6e94f2ac6197c229b4cd6b.m3u8
+http://125.94.244.169:7004/proxy/liaoning-eaecc3f39a6e94f2ac6197c229b4cd6b.m3u8
 #EXTINF:-1 ,辽宁公共
-http://124.77.81.21:1905/proxy/liaoning-acb1a5713531ac7feb7836b1b4db442c.m3u8
+http://125.94.244.169:7004/proxy/liaoning-acb1a5713531ac7feb7836b1b4db442c.m3u8
 #EXTINF:-1 ,辽宁影视剧
-http://124.77.81.21:1905/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+http://125.94.244.169:7004/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8

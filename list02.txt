@@ -1199,9 +1199,19 @@ http://gavinping.top:8188/rtp/238.200.200.83:5540
 http://gavinping.top:8188/rtp/238.200.200.69:5540
 #EXTINF:-1 ,CCTV风云足球
 http://gavinping.top:8188/rtp/238.200.200.67:5540
+#EXTINF:-1 ,CCTV高网频道
+http://gavinping.top:8188/rtp/238.200.200.76:5540
 #EXTINF:-1 ,CCTV怀旧剧场
 http://gavinping.top:8188/rtp/238.200.200.77:5540
 #EXTINF:-1 ,CCTV女性时尚
 http://gavinping.top:8188/rtp/238.200.200.74:5540
 #EXTINF:-1 ,CCTV央视台球
 http://gavinping.top:8188/rtp/238.200.200.68:5540
+
+
+#EXTINF:-1 ,大连新闻
+http://139.196.27.61:8090/proxy/dalian-7.m3u8
+#EXTINF:-1 ,大连生活
+http://139.196.27.61:8090/proxy/dalian-8.m3u8
+#EXTINF:-1 ,大连文体
+http://139.196.27.61:8090/proxy/dalian-9.m3u8

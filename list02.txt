@@ -1210,8 +1210,8 @@ http://gavinping.top:8188/rtp/238.200.200.68:5540
 
 
 #EXTINF:-1 ,大连新闻
-http://139.196.27.61:8090/proxy/dalian-7.m3u8
+http://1.14.201.195:1905/proxy/dalian-7.m3u8
 #EXTINF:-1 ,大连生活
-http://139.196.27.61:8090/proxy/dalian-8.m3u8
+http://1.14.201.195:1905/proxy/dalian-8.m3u8
 #EXTINF:-1 ,大连文体
-http://139.196.27.61:8090/proxy/dalian-9.m3u8
+http://1.14.201.195:1905/proxy/dalian-9.m3u8
